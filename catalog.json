@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-05T14:59:44.267Z",
- "launcherVersion": "0.1.110",
+ "generatedAt": "2026-12-13T13:35:02.877Z",
+ "launcherVersion": "0.1.111",
  "sets": [
   {
    "id": "anachronox",
@@ -24412,14 +24412,15 @@
    "statusNote": "Replay reading and results confirmed live.",
    "notes": [
     "StarCraft: Remastered ships with Blizzard's anti-cheat, so Vault never reads its memory. Achievements come from the replay StarCraft writes when every match ends (Documents\\StarCraft\\Maps\\Replays), parsed with screp (Apache-2.0).",
+    "Win achievements count games against other players. StarCraft doesn't record who won a game against the computer (the replay has no result), so those games can't count for wins. Unit, building, research and campaign achievements count in every game.",
     "Achievements pop on the score screen when a match ends, not during play.",
     "Your player is found by name (Settings → StarCraft player name) or, in games with just one human, automatically.",
     "Unit, building and research achievements count what you ordered, as recorded in the replay.",
     "Your last game counts even if Vault was closed while you played (StarCraft keeps the last replay).",
     "Campaign missions: StarCraft keeps campaign progress on Blizzard's servers, so Vault learns it from your save games. Save a game once in each new mission (Menu, Save Game) and the missions before it count as beaten."
    ],
-   "achievementCount": 161,
-   "points": 2605,
+   "achievementCount": 156,
+   "points": 2455,
    "achievements": [
     {
      "id": "gg",
@@ -24462,27 +24463,6 @@
      "description": "Win at least one game with each race.",
      "points": 25,
      "group": "Races"
-    },
-    {
-     "id": "outnumbered",
-     "title": "Outnumbered",
-     "description": "Win against 2 or more computer opponents.",
-     "points": 15,
-     "group": "Skirmish"
-    },
-    {
-     "id": "against-the-odds",
-     "title": "Against the Odds",
-     "description": "Win against 3 or more computer opponents.",
-     "points": 25,
-     "group": "Skirmish"
-    },
-    {
-     "id": "one-vs-seven",
-     "title": "One Against Seven",
-     "description": "Win against 7 computer opponents.",
-     "points": 50,
-     "group": "Skirmish"
     },
     {
      "id": "rush",
@@ -25092,20 +25072,6 @@
      "description": "As Protoss, beat all three races (over all your games).",
      "points": 25,
      "group": "Matchups"
-    },
-    {
-     "id": "x-ffa-7",
-     "title": "Last One Standing",
-     "description": "Win a game against 7 computer opponents.",
-     "points": 40,
-     "group": "Challenges"
-    },
-    {
-     "id": "x-cpu-3",
-     "title": "Outnumbered",
-     "description": "Win a game against 3 or more computer opponents.",
-     "points": 20,
-     "group": "Challenges"
     },
     {
      "id": "x-rush-8",

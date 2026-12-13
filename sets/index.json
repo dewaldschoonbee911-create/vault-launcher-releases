@@ -1,5 +1,5 @@
 {
- "launcherVersion": "0.1.110",
+ "launcherVersion": "0.1.111",
  "sets": [
   {
    "id": "anachronox",
@@ -264,7 +264,7 @@
    "id": "starcraft",
    "file": "starcraft.json",
    "version": 1,
-   "sha256": "239ec802b08428bfea31c9a6b144c01967a4c01dd50395c0c771e38ce9f7e274"
+   "sha256": "d4bfb500d0539b5f5e70b279bb5446d682dcba52fdd998c811af4727e01fa9c7"
   },
   {
    "id": "supcom",

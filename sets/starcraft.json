@@ -13,8 +13,9 @@
  "md5": [],
  "notes": [
   "StarCraft: Remastered ships with Blizzard's anti-cheat, so Vault never reads its memory. Achievements come from the replay StarCraft writes when every match ends (Documents\\StarCraft\\Maps\\Replays), parsed with screp (Apache-2.0).",
+  "Win achievements count games against other players. StarCraft doesn't record who won a game against the computer (the replay has no result), so those games can't count for wins. Unit, building, research and campaign achievements count in every game.",
   "Achievements pop on the score screen when a match ends, not during play.",
-  "Your player is found by name (Settings \u2192 StarCraft player name) or, in games with just one human, automatically.",
+  "Your player is found by name (Settings → StarCraft player name) or, in games with just one human, automatically.",
   "Unit, building and research achievements count what you ordered, as recorded in the replay.",
   "Your last game counts even if Vault was closed while you played (StarCraft keeps the last replay).",
   "Campaign missions: StarCraft keeps campaign progress on Blizzard's servers, so Vault learns it from your save games. Save a game once in each new mission (Menu, Save Game) and the missions before it count as beaten."
@@ -53,7 +54,7 @@
   },
   {
    "id": "zerg-win",
-   "title": "Overmind\u2019s Favourite",
+   "title": "Overmind’s Favourite",
    "description": "Win a game as Zerg.",
    "points": 10,
    "group": "Races",
@@ -82,39 +83,6 @@
    "rule": {
     "win": true,
     "allRacesWon": true
-   }
-  },
-  {
-   "id": "outnumbered",
-   "title": "Outnumbered",
-   "description": "Win against 2 or more computer opponents.",
-   "points": 15,
-   "group": "Skirmish",
-   "rule": {
-    "win": true,
-    "minComputerOpponents": 2
-   }
-  },
-  {
-   "id": "against-the-odds",
-   "title": "Against the Odds",
-   "description": "Win against 3 or more computer opponents.",
-   "points": 25,
-   "group": "Skirmish",
-   "rule": {
-    "win": true,
-    "minComputerOpponents": 3
-   }
-  },
-  {
-   "id": "one-vs-seven",
-   "title": "One Against Seven",
-   "description": "Win against 7 computer opponents.",
-   "points": 50,
-   "group": "Skirmish",
-   "rule": {
-    "win": true,
-    "minComputerOpponents": 7
    }
   },
   {
@@ -1299,30 +1267,6 @@
    }
   },
   {
-   "id": "x-ffa-7",
-   "title": "Last One Standing",
-   "description": "Win a game against 7 computer opponents.",
-   "points": 40,
-   "group": "Challenges",
-   "rule": {
-    "finished": true,
-    "win": true,
-    "minComputerOpponents": 7
-   }
-  },
-  {
-   "id": "x-cpu-3",
-   "title": "Outnumbered",
-   "description": "Win a game against 3 or more computer opponents.",
-   "points": 20,
-   "group": "Challenges",
-   "rule": {
-    "finished": true,
-    "win": true,
-    "minComputerOpponents": 3
-   }
-  },
-  {
    "id": "x-rush-8",
    "title": "Rush Hour",
    "description": "Win in under 8 minutes.",
@@ -2041,7 +1985,7 @@
  "testGuide": [
   {
    "title": "Play a skirmish against the computer",
-   "detail": "Single Player \u2192 Skirmish. Play until you win (or quit). When the score screen appears, \"Last game\" below fills in."
+   "detail": "Single Player → Skirmish. Play until you win (or quit). When the score screen appears, \"Last game\" below fills in."
   },
   {
    "title": "Check the result",
