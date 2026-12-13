@@ -1,8 +1,8 @@
-version: 0.1.111
+version: 0.1.112
 files:
-  - url: https://github.com/dewaldschoonbee911-create/vault-launcher-releases/releases/download/v0.1.111/VaultLauncher-Setup-0.1.111.exe
-    sha512: mFXwrqPSZaRbur9TOdtz1Vvx+eMigyBKdcGmIcxUQ3ouKgbUWETFu1GQPROPiucq0aJeznNxUpV+pNTxxvj6+w==
-    size: 102904176
-path: https://github.com/dewaldschoonbee911-create/vault-launcher-releases/releases/download/v0.1.111/VaultLauncher-Setup-0.1.111.exe
-sha512: mFXwrqPSZaRbur9TOdtz1Vvx+eMigyBKdcGmIcxUQ3ouKgbUWETFu1GQPROPiucq0aJeznNxUpV+pNTxxvj6+w==
-releaseDate: '2026-12-13T13:34:15.629Z'
+  - url: https://github.com/dewaldschoonbee911-create/vault-launcher-releases/releases/download/v0.1.112/VaultLauncher-Setup-0.1.112.exe
+    sha512: h8T6YvD+oJPvVlIba7wG1QxrE96cFtMB77s+unPhkrTu6zf8VGmELBw6Ap2cREK9VWQP/ynJxOGBrdRvnEvZqw==
+    size: 102904168
+path: https://github.com/dewaldschoonbee911-create/vault-launcher-releases/releases/download/v0.1.112/VaultLauncher-Setup-0.1.112.exe
+sha512: h8T6YvD+oJPvVlIba7wG1QxrE96cFtMB77s+unPhkrTu6zf8VGmELBw6Ap2cREK9VWQP/ynJxOGBrdRvnEvZqw==
+releaseDate: '2026-12-13T13:41:19.265Z'
